@@ -1,9 +1,9 @@
 Test Plan: Swag Labs E-commerce Website
 
-Project Name: Swag Labs E-commerce Platform
-Version: 1.0
-Date: July 5, 2025
-Author: Roan Hidalgo (Robot Test Labs Inc)
+* Project Name: Swag Labs E-commerce Platform
+* Version: 1.0
+* Date: July 5, 2025
+* Author: Roan Hidalgo (Robot Test Labs Inc)
 
 1. Introduction
 This document outlines the test plan for the SwagStore E-commerce Website, a platform designed for users to browse, select, and purchase various products. The goal of this testing is to ensure the website functions correctly, meets all specified requirements, provides a positive user experience, and is free of critical defects.
