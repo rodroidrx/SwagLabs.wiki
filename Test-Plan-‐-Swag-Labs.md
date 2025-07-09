@@ -1,10 +1,10 @@
-Test Plan: Swag Labs E-commerce Website
+# Test Plan: Swag Labs E-commerce Website
 
-* Project Name: Swag Labs E-commerce Platform
-* Version: 1.0
-* Date: July 5, 2025
-* Author: Roan Hidalgo (Robot Test Labs Inc)
-
+Project Name: Swag Labs E-commerce Platform<br>
+Version: 1.0
+Date: July 5, 2025<br>
+Author: Roan Hidalgo (Robot Test Labs Inc)<br>
+***
 1. Introduction
 This document outlines the test plan for the SwagStore E-commerce Website, a platform designed for users to browse, select, and purchase various products. The goal of this testing is to ensure the website functions correctly, meets all specified requirements, provides a positive user experience, and is free of critical defects.
 
@@ -15,8 +15,9 @@ Validate data integrity and security measures.
 Confirm user interface (UI) and user experience (UX) elements are intuitive and visually appealing.
 Identify and report all defects to the development team for resolution.
 
-3. Scope of Testing
-3.1. In-Scope
+3. Scope of Testing<br>
+3.1. In-Scope:
+<ul>
 User Management:
 User Registration (if applicable)
 User Login/Logout (Standard, Locked Out, Problem User, Performance Glitch User)
@@ -43,9 +44,9 @@ Error Handling:
 Validation messages for invalid inputs
 Error pages for unavailable resources
 Security:
-Basic authentication checks (e.g., handling invalid credentials)
+Basic authentication checks (e.g., handling invalid credentials)</ul><br>
 
-3.2. Out-of-Scope
+3.2. Out-of-Scope<br>
 Integration with external payment gateways (Swag Labs uses a simulated payment)
 Detailed backend database testing (focused on frontend interaction and data display)
 Extensive penetration testing (basic security checks are in scope)
