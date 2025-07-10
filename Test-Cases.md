@@ -1,3 +1,6 @@
+## Objective: 
+To ensure the Swag Labs shopping experience is robust, user-friendly, and functions as expected across various scenarios.
+
 ## 1. Product Browsing & Filtering
 | Test Case ID | Description                            | Steps to Reproduce                                                                      | Expected Result                                                                                            | Priority |
 |--------------|----------------------------------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|----------|
