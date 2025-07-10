@@ -83,7 +83,7 @@ Valid and invalid shipping information.
 
 ## 6. Test Deliverables
 * Test Plan Document (this document)
-* Test Cases/Scenarios
+* [Test Cases](https://github.com/rodroidrx/SwagLabs/wiki/Test-Cases)
 * Test Data
 * Test Summary / Defect Report
 * Traceability Matrix (linking requirements to test cases)
